@@ -1,0 +1,1 @@
+A low-level, simplified and minimal machine learning model operating only on a 5900X CPU and Gen3x4 NVMe drives and tribute to the spirit of Terry Davis.
